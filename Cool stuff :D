@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hollow Knight Spinner — Characters & Charms</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header>
+    <h1>Hollow Knight Spinner</h1>
+    <p class="subtitle">Spin for a character / NPC. After the spin, click the arrow to open the charms spinner.</p>
+  </header>
+
+  <main>
+    <section class="spinner-section">
+      <div class="wheel-wrapper">
+        <canvas id="characterWheel" aria-label="Characters spinner wheel" aria-live="polite"></canvas>
+        <div id="wheelPointer" class="pointer" aria-hidden="true">▼</div>
+      </div>
+
+      <div class="controls">
+        <button id="spinButton" class="primary" aria-label="Spin Characters">Spin Characters</button>
+        <div id="result" class="result" aria-live="polite">Click Spin to start</div>
+        <button id="openCharmsButton" class="arrow hidden" title="Open charms spinner" aria-label="Open Charms Spinner">➤</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Charms modal -->
+  <div id="charmsModal" class="modal hidden" role="dialog" aria-labelledby="charmsTitle" aria-modal="true">
+    <div class="modal-content">
+      <button class="close" id="closeModalBtn" aria-label="Close Charms Modal">✕</button>
+      <h2 id="charmsTitle">Charms Spinner</h2>
+      <div class="wheel-wrapper small">
+        <canvas id="charmWheel" aria-label="Charms spinner wheel" aria-live="polite"></canvas>
+        <div class="pointer" aria-hidden="true">▼</div>
+      </div>
+      <div class="controls">
+        <button id="spinCharmButton" class="primary" aria-label="Spin Charms">Spin Charms</button>
+        <div id="charmResult" class="result" aria-live="polite">Click Spin to start</div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <small>Edit characters & charms in script.js arrays. Ask me to push this to your repo if you want.</small>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+
+</html>
